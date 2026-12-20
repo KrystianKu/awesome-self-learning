@@ -69,6 +69,7 @@ Applications and tools that support learning, practice, and retention.
 - [Readwise](https://readwise.io/) — Tool for reviewing highlights and notes.
 - [ChatGPT](https://chatgpt.com/) — AI assistant for learning, tutoring, brainstorming, and research support.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search and learning platform.
+- [DrawMini](https://drawmini.com) - Free browser version of Paint 11 for people without Windows, for practising drawing and making simple visuals on Mac, Linux or Chromebook with no account.
 
 ## Knowledge Management
 
